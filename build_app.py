@@ -52,6 +52,7 @@ INFO = {
     "LSMinimumSystemVersion": "14.0",     # Qt / PySide6 6.12 needs macOS 14
     "LSApplicationCategoryType": "public.app-category.productivity",
     "NSHighResolutionCapable": True,
+    "NSHumanReadableCopyright": "Copyright © 2026 Ninth Lantern LLC. MIT licence.",
     "NSMicrophoneUsageDescription":
         f"{APP_TITLE} listens only while you dictate, to type what you say. Audio is "
         f"used to recognise your words, then discarded; {APP_TITLE} is designed so "
@@ -218,7 +219,7 @@ Speech models (not part of this app)
 The speech models leetsay downloads are NVIDIA's Parakeet TDT 0.6B v2 and v3,
 under CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/), converted to
 ONNX and reduced to 8 bits by this project
-(https://github.com/sudo-csmith/leetsay-models). NVIDIA has not reviewed or
+(https://github.com/sudoleet/leetsay-models). NVIDIA has not reviewed or
 endorsed leetsay or these conversions. The speech detector is Silero VAD,
 Copyright (c) 2020-present Silero Team, MIT (Silero-VAD-LICENSE.txt).
 

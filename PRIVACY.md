@@ -1,9 +1,9 @@
 # Privacy
 
 This page describes how leetsay for Mac handles information. leetsay is
-open-source software that runs on your own Mac. Its author does not run any
-server or service for it and does not receive, collect or store any
-information about you or your use of it.
+open-source software that runs on your own Mac. Ninth Lantern LLC, which
+publishes leetsay, does not run any server or service for it and does not
+receive, collect or store any information about you or your use of it.
 
 This page describes how the software is designed to behave. It is not a
 contract and gives no guarantee; leetsay is provided "as is", without warranty
@@ -11,11 +11,11 @@ of any kind (see [LICENSE](LICENSE) and the Disclaimer in the
 [README](README.md)). You can check every statement here yourself by reading
 the source code.
 
-## What the developer collects
+## What Ninth Lantern LLC collects
 
 Nothing. leetsay has no accounts, no analytics, no telemetry, no crash
-reporting, no advertising and no servers of its own. The developer has no way
-to see who uses it or what they do with it.
+reporting, no advertising and no servers of its own. Ninth Lantern LLC has no
+way to see who uses it or what they do with it.
 
 ## Your voice and your words
 

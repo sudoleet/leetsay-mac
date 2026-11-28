@@ -1,26 +1,42 @@
+<h1 align="center">leetsay for Mac</h1>
+
 <p align="center">
-  <img src="assets/leetsay-hero-mac.webp" width="100%"
-  alt="Illustration: hold Right Option, speak, let go, and the words are typed into a text window.">
+  <b>Hold a key, speak, let go. Your words are typed into whatever app you are using.</b><br>
+  Offline dictation for the Mac. Speech is recognised on your own Mac.
 </p>
 
 <p align="center">
-  <a href="https://github.com/sudo-csmith/leetsay-mac/releases/latest"><img
+  <a href="https://github.com/sudoleet/leetsay-mac/releases/latest"><img
   src="assets/button-download-mac.png" height="64" alt="Download for Mac"></a>
-  <a href="https://github.com/sudo-csmith/leetsay"><img
+  <a href="https://github.com/sudoleet/leetsay"><img
   src="assets/button-leetsay-for-windows.png" height="64" alt="leetsay for Windows"></a>
+  <br>
+  Straight to the file:
+  <a href="https://github.com/sudoleet/leetsay-mac/releases/latest/download/leetsay-mac-apple-silicon.dmg"><b>Apple silicon</b> (M1 and later)</a>
+  ·
+  <a href="https://github.com/sudoleet/leetsay-mac/releases/latest/download/leetsay-mac-intel.dmg"><b>Intel</b></a>
+</p>
+
+<!-- THE RECORDING GOES HERE. When the real screen recording is made, it
+     replaces the whole paragraph below (the illustration and its caption). -->
+<p align="center">
+  <img src="assets/leetsay-hero-mac.webp" width="100%"
+  alt="Illustration: hold Right Option, speak, let go, and the words are typed into a text window.">
   <br>
   <sub>Illustration, not a screen recording. The real card follows your
   accent colour and theme.</sub>
 </p>
+<!-- END OF THE PLACE FOR THE RECORDING. -->
 
-Local dictation for the Mac. Hold a key, speak, let go: your words are typed
-into whatever app you are using.
+- **Made for talking to AI coding tools**, and just as good for emails, chats and documents.
+- **Private.** No accounts, statistics or tracking. leetsay blocks its own network access.
+- **Free and open source** (MIT), provided as is: please read the [Disclaimer](#disclaimer).
 
-- Talk your prompts into an AI coding tool, or dictate emails, chats and documents.
-- Speech is recognised on your own Mac. No accounts, statistics or tracking.
-- Open source, provided as is: please read the [Disclaimer](#disclaimer).
+Try it in your browser first: **[leetsay.com](https://leetsay.com)**.
 
-**[Download for Mac](https://github.com/sudo-csmith/leetsay-mac/releases)** (macOS 14 Sonoma or later, Intel or Apple Silicon, a microphone, about 1 GB of free memory and about 800 MB of disk space). The Windows version is at [sudo-csmith/leetsay](https://github.com/sudo-csmith/leetsay).
+Needs macOS 14 Sonoma or later (Apple silicon or Intel), a microphone, about 1 GB of free
+memory and about 800 MB of disk space. On Windows? Get
+[leetsay for Windows](https://github.com/sudoleet/leetsay).
 
 ## How it works
 
@@ -30,7 +46,7 @@ into whatever app you are using.
 - **Speech becomes text on your Mac**, using NVIDIA's Parakeet speech model.
   leetsay is designed not to save your audio or send it anywhere.
 - **The model is downloaded once** (about 660 MB) from this project's
-  [leetsay-models](https://github.com/sudo-csmith/leetsay-models) page on
+  [leetsay-models](https://github.com/sudoleet/leetsay-models) page on
   github.com, after you agree in a window that says "This application will go
   online". Every file is checked against a fingerprint built into leetsay.
 - **leetsay blocks its own network access** and opens it only for a download
@@ -47,7 +63,7 @@ More in [PRIVACY.md](PRIVACY.md).
 ## Installing
 
 1. Download the `.dmg` for your kind of Mac from the newest
-   [release](https://github.com/sudo-csmith/leetsay-mac/releases): Apple menu ›
+   [release](https://github.com/sudoleet/leetsay-mac/releases): Apple menu ›
    About This Mac shows "Intel", or "Apple M1", "M2" and so on.
 2. Open it and drag **leetsay** into **Applications**, then open it from there.
    macOS asks once whether to open an app from the internet: click **Open**.
@@ -145,7 +161,7 @@ from System Settings › Privacy & Security › Accessibility and Microphone.
   of Apple Inc.; other names belong to their owners and are used only to
   describe what leetsay works with.
 - **Official downloads** are only those on this repository's
-  [Releases](https://github.com/sudo-csmith/leetsay-mac/releases) page.
+  [Releases](https://github.com/sudoleet/leetsay-mac/releases) page.
 - **Name and icon.** The MIT licence covers the code, not the name "leetsay"
   or its icon. Modified copies must use a different name and must not appear
   official.
@@ -165,10 +181,14 @@ approved by hand.
 
 ## Licence and credits
 
-MIT licence, see [LICENSE](LICENSE). Speech model: Parakeet TDT 0.6B v2 by
+MIT licence, see [LICENSE](LICENSE). Copyright (c) 2026 Ninth Lantern LLC.
+
+sudoleet is a trade name of Ninth Lantern LLC.
+
+Speech model: Parakeet TDT 0.6B v2 by
 NVIDIA Corporation, under the CC-BY-4.0 licence, converted to ONNX and reduced
 to 8 bits by this project
-([github.com/sudo-csmith/leetsay-models](https://github.com/sudo-csmith/leetsay-models)).
+([github.com/sudoleet/leetsay-models](https://github.com/sudoleet/leetsay-models)).
 Not reviewed or endorsed by NVIDIA. The 25-language Parakeet TDT 0.6B v3 is
 credited the same way; these and the libraries leetsay uses are listed in
 [CREDITS.md](CREDITS.md).

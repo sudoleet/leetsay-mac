@@ -185,7 +185,7 @@ jobs:
             GATEKEEPER="**\"Apple could not verify leetsay\".** leetsay is not yet signed with an Apple Developer certificate, so macOS shows this the first time. Click **Done**, open **System Settings › Privacy & Security**, scroll down and click **Open Anyway**, then confirm. See the README for details."
           fi
           cat > notes.md <<EOF
-          leetsay for Mac $V: local dictation for the Mac.
+          leetsay for Mac $V: offline dictation for the Mac.
 
           Download the **.dmg** for your kind of Mac (Apple menu › About This Mac shows "Intel", or "Apple M1", "M2" and so on), open it and drag **leetsay** into **Applications**. Needs macOS 14 Sonoma or later.
 

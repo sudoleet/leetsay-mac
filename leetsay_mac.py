@@ -232,12 +232,12 @@ MODELS = [
     ("nemo-parakeet-tdt-0.6b-v3", "25 European languages (Parakeet v3)", "int8", "about 670 MB"),
 ]
 MODEL = "nemo-parakeet-tdt-0.6b-v2"          # the one in use (setting "model")
-APP_REPO = "sudo-csmith/leetsay-mac"        # the Mac version's own repository
+APP_REPO = "sudoleet/leetsay-mac"        # the Mac version's own repository
 # Where the speech models come from: this project's own releases on github.com,
 # converted in the open from NVIDIA's originals. Every file of every model,
 # with its exact size and SHA-256: a file is used only if it matches, wherever
 # it came from. The same values as the Windows version's (0.2.0).
-MODELS_REPO = "sudo-csmith/leetsay-models"
+MODELS_REPO = "sudoleet/leetsay-models"
 MODELS_PAGE = "https://github.com/%s/releases" % MODELS_REPO
 MODEL_RELEASES = {
     "nemo-parakeet-tdt-0.6b-v2": [{
@@ -7748,7 +7748,7 @@ class Dictation(QObject):
         folder = local_model_dir()
         release = matching_release() if folder else None
         lines = [
-            f"Local dictation for Mac. Speech is recognised on this Mac by NVIDIA's "
+            f"Offline dictation for Mac. Speech is recognised on this Mac by NVIDIA's "
             f"Parakeet model; {APP_TITLE} is designed not to save your audio or send it "
             f"anywhere.",
             "",
@@ -7773,7 +7773,8 @@ class Dictation(QObject):
             f"their licences: CREDITS.md, and leetsay.app › Contents › Resources › "
             f"licenses.",
             "",
-            "Open-source software under the MIT licence, provided as is, without any warranty. "
+            "© 2026 Ninth Lantern LLC. Open-source software under the MIT licence, provided "
+            "as is, without any warranty. "
             "Speech recognition makes mistakes, and can add words that were never said: "
             "check the text before you send it, and do not rely on it where a wrong word "
             "could cause harm. You are responsible for where the text it types goes.",

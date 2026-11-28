@@ -1,7 +1,8 @@
 # Security
 
-leetsay is an open-source, volunteer-maintained project, provided "as is" without
-warranty of any kind (see [LICENSE](LICENSE)). Security reports are welcome and
+leetsay is an open-source, volunteer-maintained project, published by Ninth
+Lantern LLC and provided "as is" without warranty of any kind (see
+[LICENSE](LICENSE)). Security reports are welcome and
 are looked at on a best-effort basis; no response time, fix or support is
 promised.
 

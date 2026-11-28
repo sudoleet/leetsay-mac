@@ -12,7 +12,7 @@ made by NVIDIA and released under the
   [v2](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2) and
   [v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3).
 - leetsay downloads them from this project's own model page,
-  [leetsay-models](https://github.com/sudo-csmith/leetsay-models), where they
+  [leetsay-models](https://github.com/sudoleet/leetsay-models), where they
   are converted in the open from NVIDIA's originals. Changes made: exported to
   the ONNX format with NVIDIA's own toolkit, and weights reduced to 8 bits
   (int8). Nothing was retrained. The exact source version, the steps and the
@@ -31,7 +31,7 @@ leetsay uses the **Silero VAD** voice activity model, Copyright (c)
 2020-present Silero Team, under the MIT licence
 ([snakers4/silero-vad](https://github.com/snakers4/silero-vad)), so that
 silence is not read as words. leetsay downloads it, unchanged, from
-[leetsay-models](https://github.com/sudo-csmith/leetsay-models); it is the
+[leetsay-models](https://github.com/sudoleet/leetsay-models); it is the
 file from Silero VAD's official release v6.2.3, with its licence.
 
 ## Libraries
